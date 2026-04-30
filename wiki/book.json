@@ -1,0 +1,19 @@
+{
+    "title": "Wiki de Items - FiveM QBCore",
+    "description": "Wiki oficial con todos los items del servidor de FiveM, organizados por categorías.",
+    "language": "es",
+    "author": "Staff del servidor",
+    "plugins": [
+        "search",
+        "lunr",
+        "expandable-chapters-small",
+        "anchorjs",
+        "back-to-top-button",
+        "-sharing"
+    ],
+    "pluginsConfig": {
+        "theme-default": {
+            "showLevel": true
+        }
+    }
+}
